@@ -1,18 +1,18 @@
 {
-  "timestamp": "2027-01-01T11:55:15.726690Z",
+  "timestamp": "2027-01-01T19:09:09.049701Z",
   "fear_greed": {
     "value": 19,
     "classification": "Extreme Fear"
   },
   "BTC": {
-    "liquidity_score": 3,
+    "liquidity_score": 15,
     "direction": "NEUTRAL",
     "recommended_action": "NEUTRAL",
     "details": {
-      "price": 49457,
-      "change_24h": -3.07,
-      "volume_24h": 21995263770.700523,
-      "market_cap": 995282898339.4442
+      "price": 48948,
+      "change_24h": -0.4,
+      "volume_24h": 16292321738.667887,
+      "market_cap": 984974102390.4202
     }
   },
   "ETH": {
@@ -20,10 +20,10 @@
     "direction": "NEUTRAL",
     "recommended_action": "NEUTRAL",
     "details": {
-      "price": 1613.66,
-      "change_24h": -1.58,
-      "volume_24h": 7473163818.701264,
-      "market_cap": 197440750248.83536
+      "price": 1612.21,
+      "change_24h": 1.9,
+      "volume_24h": 5481413748.942517,
+      "market_cap": 197247991101.40222
     }
   },
   "version": "2.0"
